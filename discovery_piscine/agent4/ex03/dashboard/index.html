@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nour Eddin's study toolkit</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Nour Eddin’s study toolkit</h1>
+  <p>Two small agents that explain the code and documents I need to understand.</p>
+</header>
+<main>
+  <section class="tools">
+    <article class="tool">
+      <h2>Python Code Explainer</h2>
+      <p>Paste Python code, get an explanation in Arabic.</p>
+      <div class="output" dir="auto">
+<!-- TOOL_01_OUTPUT_START -->
+<div dir="rtl" lang="ar" style="text-align:right;line-height:1.8">
+<pre dir="ltr" style="text-align:left;overflow-x:auto"><code>for number in range(3):
+    print(number)</code></pre>
+<h3>ملخص البرنامج</h3>
+<p>البرنامج يستخدم حلقة <code dir="ltr">for</code> لتكرار عدد من المرات (ثلاث مرات) ويطبع قيمة المتغيّر <code dir="ltr">number</code> في كل دورة.</p>
+<h3>الشرح خطوة بخطوة</h3>
+<pre dir="ltr" style="text-align:left;overflow-x:auto;padding:12px;border:1px solid #8886;border-radius:8px"><code>for number in range(3):
+    print(number)</code></pre>
+<ol start="1">
+<li><strong><code dir="ltr">for number in range(3):</code></strong></li>
+</ol>
+<ul>
+<li><code dir="ltr">range(3)</code> تُنشئ كائنًا يُولّد الأعداد الصحيحة من <code dir="ltr">0</code> إلى <code dir="ltr">2</code> (الحد الأعلى غير شامل).</li>
+<li>الحلقة <code dir="ltr">for</code> تأخذ كل قيمة من هذا الكائن وتُخزّنها مؤقتًا في المتغيّر <code dir="ltr">number</code>.</li>
+<li>بعد كل دورة، ينتقل إلى القيمة التالية تلقائيًا.</li>
+</ul>
+<ol start="2">
+<li><strong>السطرة داخل الحلقة <code dir="ltr">print(number)</code></strong></li>
+</ol>
+<ul>
+<li>تُنفّذ في كل مرة تُعطى فيها قيمة جديدة للمتغيّر <code dir="ltr">number</code>.</li>
+<li>الدالة <code dir="ltr">print</code> تُظهر القيمة على الشاشة متبوعة بسطر جديد افتراضيًا.</li>
+</ul>
+<h3>المتغيرات والدوال والشروط والحلقات</h3>
+<ul>
+<li><strong>المتغيّر <code dir="ltr">number</code></strong>: يُعرّف داخل الحلقة فقط، لكنه يبقى موجودًا بعد انتهاء الحلقة (في بايثون لا يُنشأ نطاق جديد للمتغيّر داخل الحلقة). قيمته الأخيرة ستكون <code dir="ltr">2</code> إذا نفّذت الحلقة على الأقل مرة واحدة.</li>
+<li><strong>الدالة <code dir="ltr">range</code></strong>: تُعيد تسلسلًا من الأعداد. الصيغة العامة <code dir="ltr">range(start, stop, step)</code>؛ هنا استخدمنا الشكل المختصر <code dir="ltr">range(stop)</code> حيث <code dir="ltr">start</code> يساوي <code dir="ltr">0</code> و<code dir="ltr">step</code> يساوي <code dir="ltr">1</code>.</li>
+<li><strong>الحلقة <code dir="ltr">for</code></strong>: تُستخدم لتكرار مجموعة من القيم. لا تحتاج إلى شرط صريح أو تعديل يدوي للعداد؛ كل ذلك يُدار تلقائيًا.</li>
+<li><strong>الدالة <code dir="ltr">print</code></strong>: تُطبع القيم على المخرجات القياسية (عادةً الشاشة).</li>
+</ul>
+<h3>الناتج المتوقع</h3>
+<p>عند تشغيل البرنامج، سيظهر التالي بالترتيب:</p>
+<pre dir="ltr" style="text-align:left;overflow-x:auto;padding:12px;border:1px solid #8886;border-radius:8px"><code>0
+1
+2</code></pre>
+<p>كل رقم يُطبع في سطر منفصل لأن <code dir="ltr">print</code> يضيف سطرًا جديدًا تلقائيًا.</p>
+<h3>أخطاء محتملة ونقاط محيّرة</h3>
+<ul>
+<li><strong>الخطأ الشائع</strong>: يظن البعض أن <code dir="ltr">range(3)</code> سيطبع الأعداد من <code dir="ltr">1</code> إلى <code dir="ltr">3</code>. الحقيقة أن <code dir="ltr">range</code> يبدأ دائمًا من الصفر إذا لم يُحدّد <code dir="ltr">start</code>.</li>
+<li><strong>الخلط بين <code dir="ltr">for</code> و <code dir="ltr">while</code></strong>: في <code dir="ltr">for</code> لا تحتاج إلى تعديل المتغيّر داخل الحلقة؛ بايثون تقوم بذلك تلقائيًا.</li>
+<li><strong>التحقق من وجود <code dir="ltr">print</code> داخل الحلقة</strong>: إذا وُضع السطر <code dir="ltr">print(number)</code> خارج الحلقة (أي بدون مسافة بادئة)، سيُطبع فقط القيمة الأخيرة (<code dir="ltr">2</code>) مرة واحدة.</li>
+</ul>
+<h3>مثال ونصيحة للتعلم</h3>
+<p>جرب تعديل قيمة <code dir="ltr">range</code> لتفهم كيف يتغيّر النطاق:</p>
+<pre dir="ltr" style="text-align:left;overflow-x:auto;padding:12px;border:1px solid #8886;border-radius:8px"><code>for number in range(5, 8):
+    print(number)</code></pre>
+<p>ستحصل على:</p>
+<pre dir="ltr" style="text-align:left;overflow-x:auto;padding:12px;border:1px solid #8886;border-radius:8px"><code>5
+6
+7</code></pre>
+<p><strong>نصيحة:</strong></p>
+<ul>
+<li>دائمًا راقب المسافات البادئة (الـ *indentation*) في بايثون؛ هي التي تحدد ما هو داخل الحلقة أو الشرط.</li>
+<li>استخدم <code dir="ltr">print</code> لتتبع قيم المتغيّرات أثناء التعلم؛ سيساعدك ذلك على فهم تدفق البرنامج.</li>
+</ul>
+<hr>
+<p>ملاحظة: لم يتم تشغيل الكود. الناتج المتوقع مستنتج من قراءته.</p>
+</div>
+<!-- TOOL_01_OUTPUT_END -->
+      </div>
+    </article>
+    <article class="tool">
+      <h2>PDF Summarizer</h2>
+      <p>Give it a PDF, get the main points.</p>
+      <div class="output" dir="auto">
+<!-- TOOL_02_OUTPUT_START -->
+<div dir="auto" style="line-height:1.8">
+<h3 dir="auto">chapter1.pdf</h3>
+<h3>نظرة عامة</h3>
+<p dir="auto">هذا المستند يقدّم مقدمة عن نظام التحكم في الإصدارات Git، يوضح ما هو التحكم في الإصدارات، لماذا هو مهم، وكيفية إنشاء واستخدام المستودعات. كما يشرح خطوات العمل الأساسية مثل التتبع، الإضافة، الالتزام، والعودة إلى إصدارات سابقة.</p>
+<h3>النقاط الرئيسة</h3>
+<ul>
+<li dir="auto"><strong>ما هو التحكم في الإصدارات؟</strong> هو عملية وإجراءات لإدارة تغيّر الملفات والبرامج والمجلدات عبر الزمن (ص 2).</li>
+<li dir="auto"><strong>ما الذي يجب أن يكون تحت التحكم في الإصدارات؟</strong> أي شيء يتغيّر مع الوقت أو يحتاج إلى مشاركة (ص 3).</li>
+<li dir="auto"><strong>وظائف Git الأساسية:</strong> تتبع الملفات في حالات مختلفة، دمج إصدارات مختلفة، تحديد نسخة معينة، والعودة إلى تغييرات سابقة (ص 4).</li>
+<li dir="auto"><strong>مميزات Git:</strong> مفتوح المصدر، قابل للتوسع، يخزن كل شيء بحيث لا يُفقد أي شيء، يتيح مقارنة الملفات عبر أوقات مختلفة، عرض من قام بالتغييرات ومتى، والعودة إلى إصدارات سابقة (ص 8).</li>
+<li dir="auto"><strong>الأوامر الأساسية في الطرفية:</strong> <code dir="ltr">pwd</code> لعرض المسار الحالي، <code dir="ltr">ls</code> لعرض محتويات المجلد، <code dir="ltr">cd</code> لتغيير المجلد، <code dir="ltr">git --version</code> للتحقق من نسخة Git (ص 10-12).</li>
+<li dir="auto"><strong>إنشاء مستودع جديد:</strong> <code dir="ltr">git init</code> داخل المجلد المطلوب، ثم <code dir="ltr">git status</code> يظهر الحالة على الفرع <code dir="ltr">main</code> بدون أي عمليات ارتكاب (ص 19).</li>
+<li dir="auto"><strong>إضافة ملفات إلى منطقة التتبع (staging):</strong> <code dir="ltr">git add &lt;file&gt;</code> لإضافة ملف واحد أو <code dir="ltr">git add .</code> لإضافة كل الملفات المعدلة (ص 27).</li>
+<li dir="auto"><strong>الالتزام (commit):</strong> <code dir="ltr">git commit -m &quot;رسالة&quot;</code> يحفظ لقطة من الملفات المضافة مع رسالة توضيحية، ويمكن رؤية الرسالة دون فتح محرر نص (ص 28).</li>
+</ul>
+<h3>المصطلحات المهمة</h3>
+<ul>
+<li dir="auto"><strong>repository:</strong> دليل يحتوي على الملفات ومجلدات فرعية بالإضافة إلى تخزين Git.</li>
+<li dir="auto"><strong>staging area:</strong> مساحة مؤقتة تُضيف إليها الملفات قبل الالتزام.</li>
+</ul>
+<h3>الخلاصة</h3>
+<p dir="auto">Git هو أداة أساسية لإدارة الإصدارات تسمح بتتبع التغييرات، التعاون، والعودة إلى حالات سابقة بسهولة. تعلم الأوامر الأساسية مثل <code dir="ltr">git init</code>, <code dir="ltr">git add</code>, و <code dir="ltr">git commit</code> يتيح لك الاستفادة الكاملة من قدراته.</p>
+</div>
+<!-- TOOL_02_OUTPUT_END -->
+      </div>
+    </article>
+  </section>
+  <section>
+    <h2>My SKILLS.md collection</h2>
+    <dl>
+      <dt>Journalist</dt><dd>Turns source information into press briefings.</dd>
+      <dt>HR recruiter</dt><dd>Writes consistent job postings.</dd>
+      <dt>Communications</dt><dd>Drafts announcements in one clear voice.</dd>
+      <dt>Sales</dt><dd>Writes personalized outreach emails from client data.</dd>
+      <dt>task_01.md</dt><dd>Explains Python code in Arabic.</dd>
+      <dt>task_02.md</dt><dd>Summarizes PDF files.</dd>
+    </dl>
+  </section>
+</main>
+</body>
+</html>
