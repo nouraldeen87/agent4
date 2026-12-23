@@ -106,16 +106,10 @@ Final summary prompt that `tool_02.py` sends to the Groq API:
 ### How this prompt differed from the first one
 
 The Tool 01 prompt was a detailed specification with inputs, output sections and
-rules. For Tool 02 my first request was only the exercise name, because
-because I initially assumed that providing the exercise name, **PDF Summarizer**, would be enough for ChatGPT to understand what I needed, without giving detailed instructions about the summary structure or requirements.
-
-I then refined the prompt to make the summary more useful by requiring it to:
-
-- Group information by topic.
-- Include actual facts from the PDF rather than general statements.
-- Include page numbers for easy reference.
-- Organize the information clearly and avoid missing important details.. I then had to refine the summary prompt so it groups points by
-topic, states actual facts and adds page numbers.
+rules. For Tool 02 my first request was only the exercise name, PDF Summarizer,
+because I assumed ChatGPT would understand what I needed without details. I then
+refined the summary prompt so it groups points by topic, states actual facts
+from the PDF and adds page numbers.
 
 ### How it complements Tool 01
 
@@ -140,8 +134,7 @@ The AI assistant also tested error handling and long files using sample PDFs
 and a simulated API response.
 
 A later summary had 9 key points instead of 8 and translated "commit" into an
-unclear Arabic word, so I added two rules to the prompt. It took [N] iterations
-in total.
+unclear Arabic word, so I added two rules to the prompt.
 
 ### Improvements
 
