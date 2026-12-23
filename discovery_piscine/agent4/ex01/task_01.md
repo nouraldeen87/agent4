@@ -119,10 +119,11 @@ The generated code was reviewed for syntax and its main implementation component
 
 ### Iterations and fixes
 
-It took 3 iterations. After testing, the explanation wrongly said that the
-loop variable cannot be used after the loop. I added a rule about Python scope
-to the system prompt. The message I used to describe the problem was:
-"I don't get the range method explain it".
+It took 3 iterations. While testing, I did not fully understand how `range` was
+explained, so I asked: "I don't get the range method explain it". While
+reviewing the output, I also found that it wrongly limited the loop variable to
+the inside of the loop, so I added a rule about Python scope to the system
+prompt.
 
 ### Improvements
 
