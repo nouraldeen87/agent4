@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """
 tool_01.py - Python Code Explainer (Agentic 4x0, built on tool_template.py)
 
