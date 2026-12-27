@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """
 tool_02.py - PDF Summarizer (Agentic 4x0, built on tool_template.py)
 
